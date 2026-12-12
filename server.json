@@ -4,12 +4,31 @@
   "title": "ORIONMarkets.io",
   "description": "Trade data: who imports and exports what, buyers and suppliers, company profiles, market reports",
   "websiteUrl": "https://orionmarkets.io/mcp/",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icons": [
-    { "src": "https://orionmarkets.io/assets/favicon/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
-    { "src": "https://orionmarkets.io/assets/favicon/web-app-manifest-512x512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+    {
+      "src": "https://orionmarkets.io/assets/favicon/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://orionmarkets.io/assets/favicon/web-app-manifest-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://api.orionmarkets.io/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://api.orionmarkets.io/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/orionmarkets-io/orionmarkets-mcp",
+    "source": "github"
+  }
 }

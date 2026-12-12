@@ -1,0 +1,11 @@
+{
+  "name": "orionmarkets",
+  "version": "1.0.0",
+  "description": "Foreign trade data: who imports and exports what, buyers and suppliers, company profiles, market reports",
+  "mcpServers": {
+    "orionmarkets": {
+      "httpUrl": "https://api.orionmarkets.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
